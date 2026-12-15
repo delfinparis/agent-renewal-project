@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-13
+[KHA] License Renewal Report — 2026-12-15
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     867
+REMOVE (already renewed):     879
 KEEP (needs renewal):         156
-KEEP (no match in DFPR):      1004
-Total needing renewal:        1160
+KEEP (no match in DFPR):      1007
+Total needing renewal:        1163
 
---- Agents Who Renewed (867) ---
+--- Agents Who Renewed (879) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -15,7 +15,9 @@ Total needing renewal:        1160
   Abdul Mohammed                      | expires 04/30/2028 (already renewed)
   Abdullah Alfakih                    | expires 04/30/2028 (already renewed)
   Abdullah Ali Mohammed               | expires 04/30/2028 (already renewed)
+  Abelardo Contreras                  | expires 04/30/2028 (already renewed)
   Adam Barrera                        | expires 04/30/2028 (already renewed)
+  Adam Ibrahim                        | expires 04/30/2028 (already renewed)
   Adarsh Parikh                       | expires 04/30/2028 (already renewed)
   Adeel Makda                         | expires 04/30/2028 (already renewed)
   Adrian Martinez                     | expires 04/30/2028 (already renewed)
@@ -291,6 +293,7 @@ Total needing renewal:        1160
   Garret Glaser                       | expires 04/30/2028 (already renewed)
   Garvin John                         | expires 04/30/2028 (already renewed)
   Genesis Bencivenga                  | expires 04/30/2028 (already renewed)
+  George Kourkouvis                   | expires 04/30/2028 (already renewed)
   George Mounsef                      | expires 04/30/2028 (already renewed)
   George Olufunmi                     | expires 04/30/2028 (already renewed)
   George Tai                          | expires 04/30/2028 (already renewed)
@@ -388,6 +391,7 @@ Total needing renewal:        1160
   Joe Napoli                          | expires 04/30/2028 (already renewed)
   Joe Whiteside                       | expires 04/30/2028 (already renewed)
   Joelle Tilche                       | expires 04/30/2028 (already renewed)
+  Johana Vargas                       | expires 04/30/2028 (already renewed)
   John Guzman                         | expires 04/30/2028 (already renewed)
   John Henley III                     | expires 04/30/2028 (already renewed)
   John Lu                             | expires 04/30/2028 (already renewed)
@@ -490,6 +494,7 @@ Total needing renewal:        1160
   Laura Young                         | expires 04/30/2028 (already renewed)
   Lauren Alanis                       | expires 04/30/2028 (already renewed)
   Lawrence Mangalindan                | expires 04/30/2028 (already renewed)
+  Lawrence Williams                   | expires 04/30/2027 (already renewed)
   LeRoi Catlin                        | expires 04/30/2028 (already renewed)
   Leonardo Sabate Quilarquez          | expires 04/30/2028 (already renewed)
   Lester Lis                          | expires 04/30/2028 (already renewed)
@@ -503,6 +508,8 @@ Total needing renewal:        1160
   Ling Liu                            | expires 04/30/2028 (already renewed)
   Lisa Hall                           | expires 04/30/2028 (already renewed)
   Lisa Mays                           | expires 04/30/2028 (already renewed)
+  Lisette Baltazar                    | expires 04/30/2028 (already renewed)
+  Lonnie Thomas                       | expires 04/30/2028 (already renewed)
   Lonzo Harris                        | expires 04/30/2028 (already renewed)
   Lorenzo Ricks                       | expires 04/30/2028 (already renewed)
   Lori Dake                           | expires 04/30/2027 (already renewed)
@@ -540,6 +547,7 @@ Total needing renewal:        1160
   Marie Levin                         | expires 04/30/2028 (already renewed)
   Marija Trajkovikj                   | expires 04/30/2028 (already renewed)
   Marina Maeda                        | expires 04/30/2028 (already renewed)
+  Mario Imparato                      | expires 04/30/2028 (already renewed)
   Mario Raffanti                      | expires 04/30/2028 (already renewed)
   Mario Romano                        | expires 04/30/2028 (already renewed)
   Mark Bissonnette                    | expires 04/30/2028 (already renewed)
@@ -565,6 +573,7 @@ Total needing renewal:        1160
   Maya Garland                        | expires 04/30/2028 (already renewed)
   Megan Osberger                      | expires 04/30/2028 (already renewed)
   Melanie Vaughn                      | expires 04/30/2028 (already renewed)
+  Melesa Freerks                      | expires 04/30/2028 (already renewed)
   Melida Orbe                         | expires 04/30/2028 (already renewed)
   Melissa Barre                       | expires 04/30/2028 (already renewed)
   Melissa Broadway                    | expires 04/30/2028 (already renewed)
@@ -718,6 +727,7 @@ Total needing renewal:        1160
   Ryan Redenius                       | expires 04/30/2028 (already renewed)
   Ryan Wewerka                        | expires 04/30/2028 (already renewed)
   Sa Zhao                             | expires 04/30/2028 (already renewed)
+  Sabrina Cowan                       | expires 04/30/2028 (already renewed)
   Sabrina Mcneal                      | expires 04/30/2028 (already renewed)
   Sade Dixon                          | expires 04/30/2028 (already renewed)
   Sally Baker                         | expires 04/30/2028 (already renewed)
@@ -729,6 +739,7 @@ Total needing renewal:        1160
   Samuel Razo                         | expires 04/30/2028 (already renewed)
   Samuel Sykes                        | expires 04/30/2028 (already renewed)
   Sandra Avila                        | expires 04/30/2028 (already renewed)
+  Sandrine Scott                      | expires 04/30/2028 (already renewed)
   Sanhita Agnihotri                   | expires 04/30/2028 (already renewed)
   Sanjay Kumar                        | expires 04/30/2028 (already renewed)
   Sanjay Patel                        | expires 04/30/2028 (already renewed)
@@ -820,6 +831,7 @@ Total needing renewal:        1160
   Timothy Littleton                   | expires 04/30/2028 (already renewed)
   Timothy Ritchey                     | expires 04/30/2028 (already renewed)
   Tivia Broughton                     | expires 07/31/2026 (already renewed)
+  Todd Hornberger                     | expires 04/30/2028 (already renewed)
   Tony Razik                          | expires 04/30/2028 (already renewed)
   Tosh Chandy                         | expires 04/30/2028 (already renewed)
   Trevor Engelhardt                   | expires 04/30/2028 (already renewed)
@@ -1034,7 +1046,7 @@ Total needing renewal:        1160
   Widalis Munoz                       | expires 04/30/2026 (needs renewal)
   William Walker                      | expires 04/30/2026 (needs renewal)
 
---- Unmatched DFPR (Manual Review) (94) ---
+--- Unmatched DFPR (Manual Review) (95) ---
   WOODS ULMA                          | Exp: 04/30/2028
   SALEM OMAR                          | Exp: 04/30/2028
   PATTERSON MICHELLE                  | Exp: 04/30/2028
@@ -1112,12 +1124,9 @@ Total needing renewal:        1160
   MENDEZ ARANDA EMMANUEL              | Exp: 04/30/2028
   BARRAZA LUCIA                       | Exp: 04/30/2028
   ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
-  GIBSON SANDRA FELECIA               | Exp: 04/30/2028
-  BOVYN DAVID                         | Exp: 04/30/2028
   WELLS LAKITA                        | Exp: 04/30/2028
   LAM AMADOU                          | Exp: 04/30/2028
   SAVINO CATERINA                     | Exp: 04/30/2028
-  REHMAN SALMAN                       | Exp: 04/30/2028
   MARTINEZ ALBERTO                    | Exp: 04/30/2028
   GILJEN DANIEL                       | Exp: 04/30/2028
   TAYLOR SHAUNESE                     | Exp: 04/30/2028
@@ -1126,6 +1135,10 @@ Total needing renewal:        1160
   WYATT JONATHAN ALLEN                | Exp: 04/30/2028
   COBO MACIAS CARLOS                  | Exp: 04/30/2028
   FOGUE WAMBO LEON                    | Exp: 04/30/2027
+  GIBSON SANDRA FELECIA               | Exp: 04/30/2028
+  BOVYN DAVID                         | Exp: 04/30/2028
   GUNO DOMINADOR                      | Exp: 04/30/2028
+  REHMAN SALMAN                       | Exp: 04/30/2028
   HENDERSON-DIXON JASMINE             | Exp: 04/30/2028
   DELANEY JENNIFER                    | Exp: 04/30/2028
+  THOMAS LONNIE                       | Exp: 04/30/2028
