@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-17
+[KHA] License Renewal Report — 2026-12-18
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     879
+REMOVE (already renewed):     882
 KEEP (needs renewal):         156
-KEEP (no match in DFPR):      1008
-Total needing renewal:        1164
+KEEP (no match in DFPR):      1004
+Total needing renewal:        1160
 
---- Agents Who Renewed (879) ---
+--- Agents Who Renewed (882) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -50,6 +50,7 @@ Total needing renewal:        1164
   Aliya Abbasi                        | expires 04/30/2028 (already renewed)
   Alonzo Gamboa                       | expires 04/30/2028 (already renewed)
   Alysia Hamlet                       | expires 04/30/2028 (already renewed)
+  Alyssa Cruz                         | expires 04/30/2028 (already renewed)
   Ambrose Arrieta                     | expires 04/30/2028 (already renewed)
   Ameera Ortiz                        | expires 04/30/2028 (already renewed)
   Amin Saade                          | expires 04/30/2028 (already renewed)
@@ -111,6 +112,7 @@ Total needing renewal:        1164
   Bianca Walker                       | expires 04/30/2028 (already renewed)
   Biekhal Alkhalifa                   | expires 04/30/2028 (already renewed)
   Blanca Trevino                      | expires 04/30/2028 (already renewed)
+  Bojana Vasiljevic                   | expires 04/30/2028 (already renewed)
   Bosede Enyiema                      | expires 04/30/2028 (already renewed)
   Bowei Yan                           | expires 04/30/2028 (already renewed)
   Brad Etlin                          | expires 04/30/2028 (already renewed)
@@ -413,6 +415,7 @@ Total needing renewal:        1164
   Jose Peralta                        | expires 04/30/2028 (already renewed)
   Joseph Damore                       | expires 04/30/2028 (already renewed)
   Joseph Henley                       | expires 04/30/2028 (already renewed)
+  Joseph Nicastro                     | expires 04/30/2028 (already renewed)
   Joseph Ryan                         | expires 04/30/2027 (already renewed)
   Joseph Zaja                         | expires 04/30/2028 (already renewed)
   Josh Rodriguez                      | expires 04/30/2028 (already renewed)
@@ -552,6 +555,7 @@ Total needing renewal:        1164
   Mario Romano                        | expires 04/30/2028 (already renewed)
   Mark Bissonnette                    | expires 04/30/2028 (already renewed)
   Mark Killion                        | expires 04/30/2028 (already renewed)
+  Mark Michalek                       | expires 04/30/2028 (already renewed)
   Marshon Sutton-Morgan               | expires 04/30/2028 (already renewed)
   Marta Krupa                         | expires 04/30/2028 (already renewed)
   Marty Cless                         | expires 04/30/2028 (already renewed)
@@ -772,14 +776,13 @@ Total needing renewal:        1164
   Shlomo Arel                         | expires 04/30/2027 (already renewed)
   Shreejana Paudel                    | expires 04/30/2028 (already renewed)
   Siamak Jahangiri                    | expires 04/30/2028 (already renewed)
-  Sierra Kyles                        | expires 04/30/2028 (already renewed)
   Simplisio Perez                     | expires 04/30/2028 (already renewed)
   Sinchai Suptaveeying                | expires 04/30/2028 (already renewed)
   Snezhana Ristova                    | expires 04/30/2028 (already renewed)
   Sonia Castro                        | expires 04/30/2028 (already renewed)
   Sotir Vando                         | expires 04/30/2028 (already renewed)
   Sourabh Garg                        | expires 04/30/2028 (already renewed)
-  Sourav Mukherjee                    | expires 04/30/2028 (already renewed)
+  Sourav Mukherjee                    | expires 04/30/2027 (already renewed)
   Sparkle Carter                      | expires 04/30/2028 (already renewed)
   Staci Prince                        | expires 04/30/2027 (already renewed)
   Stephanie Kachos                    | expires 04/30/2027 (already renewed)
@@ -1119,11 +1122,11 @@ Total needing renewal:        1164
   ENG MATTHEW CALEB                   | Exp: 04/30/2028
   MOHAMMED ABDUL MAJEED ADN           | Exp: 04/30/2028
   WOODEN-SEAWOOD CASSANDRA            | Exp: 04/30/2028
-  DEPALMA ROBERT                      | Exp: 04/30/2028
   GUNDOGDU MUCAHIT                    | Exp: 04/30/2028
   MENDEZ ARANDA EMMANUEL              | Exp: 04/30/2028
   BARRAZA LUCIA                       | Exp: 04/30/2028
   ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
+  DEPALMA ROBERT                      | Exp: 04/30/2028
   WELLS LAKITA                        | Exp: 04/30/2028
   LAM AMADOU                          | Exp: 04/30/2028
   SAVINO CATERINA                     | Exp: 04/30/2028
