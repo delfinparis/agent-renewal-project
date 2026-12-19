@@ -1,13 +1,13 @@
-[KHA] License Renewal Report — 2026-12-18
+[KHA] License Renewal Report — 2026-12-19
 Source: Monday.com + data.illinois.gov (license number lookup)
 Cutoff: 04/30/2026
 
-REMOVE (already renewed):     882
+REMOVE (already renewed):     881
 KEEP (needs renewal):         156
 KEEP (no match in DFPR):      1004
 Total needing renewal:        1160
 
---- Agents Who Renewed (882) ---
+--- Agents Who Renewed (881) ---
   AJ Dobson                           | expires 04/30/2028 (already renewed)
   Aaron Franklin                      | expires 04/30/2028 (already renewed)
   Aaron Greenberg                     | expires 04/30/2028 (already renewed)
@@ -725,7 +725,6 @@ Total needing renewal:        1160
   Rosalind Morris                     | expires 04/30/2028 (already renewed)
   Ruben Camacho                       | expires 04/30/2028 (already renewed)
   Ruth Wallace                        | expires 04/30/2028 (already renewed)
-  Ryan Beard                          | expires 04/30/2028 (already renewed)
   Ryan Liang                          | expires 04/30/2028 (already renewed)
   Ryan Raymundo                       | expires 04/30/2028 (already renewed)
   Ryan Redenius                       | expires 04/30/2028 (already renewed)
@@ -1122,11 +1121,11 @@ Total needing renewal:        1160
   ENG MATTHEW CALEB                   | Exp: 04/30/2028
   MOHAMMED ABDUL MAJEED ADN           | Exp: 04/30/2028
   WOODEN-SEAWOOD CASSANDRA            | Exp: 04/30/2028
+  DEPALMA ROBERT                      | Exp: 04/30/2028
   GUNDOGDU MUCAHIT                    | Exp: 04/30/2028
   MENDEZ ARANDA EMMANUEL              | Exp: 04/30/2028
   BARRAZA LUCIA                       | Exp: 04/30/2028
   ZUBAIRY MUHAMMAD                    | Exp: 04/30/2028
-  DEPALMA ROBERT                      | Exp: 04/30/2028
   WELLS LAKITA                        | Exp: 04/30/2028
   LAM AMADOU                          | Exp: 04/30/2028
   SAVINO CATERINA                     | Exp: 04/30/2028
